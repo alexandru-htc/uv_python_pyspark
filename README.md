@@ -95,6 +95,8 @@ Run the test suite with:
 
 ```bash
 uv run pytest
+#
+pytest
 ```
 
 The current test creates a local Spark DataFrame and checks that it has three
