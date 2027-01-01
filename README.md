@@ -3,7 +3,8 @@
 A small Python project for trying out PySpark with dependencies managed by
 [uv](https://docs.astral.sh/uv/). It is intended to be used only in Ubuntu on
 WSL, through Visual Studio Code's WSL integration. It currently includes a
-helper that creates a sample Spark DataFrame and a pytest test that checks it.
+helper that creates a sample Spark DataFrame and a pytest test that checks it.  
+The Java and Python versions are valid as January 2027 for Databricks Runtime 19
 
 ## Contents
 
